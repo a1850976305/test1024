@@ -1,0 +1,321 @@
+{
+  "name": "多多纯净软件分享",
+  "plugins": [
+    {
+      "id": "com.idj.bundled.57duanju",
+      "name": "57短剧",
+      "manifest": "57duanju.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.8",
+      "description": "57短剧：合集 /dramas/{数字}/，单集 /events/{数字}/。"
+    },
+    {
+      "id": "com.idj.bundled.91duanju",
+      "name": "91短剧",
+      "manifest": "91duanju.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.8",
+      "description": "91短剧：详情 /{分类}/{数字ID}-{拼音slug}/，集数 详情URL+{集数}/。"
+    },
+    {
+      "id": "com.idj.bundled.shenye",
+      "name": "深夜短剧",
+      "manifest": "shenye.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.8",
+      "description": "深夜短剧：详情 /detail/{id}/，集数 /play/{id}-1-{集数}/。"
+    },
+    {
+      "id": "com.idj.bundled.51duanju",
+      "name": "51短剧",
+      "manifest": "51duanju.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.8",
+      "description": "51短剧：入口 51dj20.com 跳转线路 aa/ab/ac.dtfjefgfr.cc；详情 /video/{id}/，第2集起 /video/{id}/ep-{n}/。"
+    },
+    {
+      "id": "com.idj.bundled.ppp",
+      "name": "PPP.Porn",
+      "manifest": "ppp.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.2",
+      "description": "PPP.Porn：精选亚洲素人成人影片；详情 /v/{6位码}/，播放页内嵌 var stream 直链（*.ppp.porn 或 *.cdnlab.live 的 m3u8，带到期时间戳）。"
+    },
+    {
+      "id": "com.idj.bundled.321av",
+      "name": "321AV",
+      "manifest": "321av.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.2",
+      "description": "321AV：日本 AV 在线看；详情/播放 /vodplay/{数字id}-1-1.html，播放入口 /private-getvideo/{番号} 返回 playlist，取其中 v.hersav.me 的 m3u8（无 Referer 门禁、无加密）。"
+    },
+    {
+      "id": "com.idj.ext.18av",
+      "name": "18AV",
+      "manifest": "18av.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": "18AV（18av.mm-cg.com / 18av.tv）。中文字幕 / 有碼 / 無碼 / 無碼破解 / 素人 / 國產自拍 / H動畫，关键词搜索，播放地址在端内解密后直取 m3u8 多画质（1080P / 720P）。更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。"
+    },
+    {
+      "id": "com.idj.ext.ai2048",
+      "name": "2048AI",
+      "manifest": "ai2048.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": "【本插件由TG频道〖多多纯净软件分享〗提供，频道号@yydsys】\n\n2048AI（2048ai4.com）：麻豆传媒系站点，AV中文字幕、国产自拍、无码流出、探花大神、91大神、麻豆原创AI、黑料吃瓜等全部分区，关键词搜索、翻页都支持。\n\n取流走站点自己的 HLS 代理，AES-128 加密清单，分片都是完整带签名的地址，播放器直接放，不中转不卡。"
+    },
+    {
+      "id": "com.idj.ext.aida3",
+      "name": "爱豆",
+      "manifest": "aida3.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.2",
+      "description": "【本插件由TG频道〖多多纯净软件分享〗提供，频道号@yydsys】\n\n爱豆（aida3）：国产 / 传媒 / 日韩 / 欧美 / 动漫 / 免费专区六个分区，热门推荐、最近更新、视频精选三档排序，关键词搜索。站点的数据通道本身带加密，插件里已经把这一层处理掉；取流给 HLS 线路，免费区带解密密钥、VIP 区是明文切片。"
+    },
+    {
+      "id": "com.idj.ext.aiguo",
+      "name": "爱果短剧",
+      "manifest": "aiguo.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": "爱果短剧(aigo)：最新更新/黄果短剧/爱果原创/魔改短剧 四个分类，关键词搜索与翻页；页面直接解析剧集列表与分集，播放走站点自己的播放会话接口取 HLS 地址。该站除第 1 集外需要登录账号才能播放，插件会明确提示。简介首行带频道信息。更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。"
+    },
+    {
+      "id": "com.idj.ext.chaoliu",
+      "name": "潮流AV",
+      "manifest": "chaoliu.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.3.4",
+      "description": "潮流AV（18AV 家族）。中文字幕 / 有碼 / 無碼 / 無碼破解 / 素人 / 國產自拍 / H動畫，关键词搜索，播放地址在端内解密后直取 m3u8 多画质。v1.3.2：修好上滑加载 —— 搜索列表能继续翻页；首页一次铺开多页；翻页出现空页不再卡住或报错。v1.3.1：详情简介统一带上频道信息（TG 〖多多纯净软件分享〗@yydsys）。v1.3.3：简介推广语改为【】包裹。v1.3.4：播放密文解析兼容站方改结构后的对象写法与双引号键名，线路识别更稳。"
+    },
+    {
+      "id": "com.idj.ext.chengguo",
+      "name": "橙果短剧",
+      "manifest": "chengguo.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": "橙果短剧(chengguodj)：橙果原创/AI短剧/真人短剧/AI魔改/AI漫剧 5 条线路 + 15 个题材标签，关键词搜索与翻页；站点接口响应是 AES 加密的，插件内解密后直取 m3u8 播放列表。封面走站点自己的图片代理（原图是加密封面，直连显示不出来）。简介首行带频道信息。更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。"
+    },
+    {
+      "id": "com.idj.ext.dsav",
+      "name": "DSAV",
+      "manifest": "dsav.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.3",
+      "description": "DSAV（dsav.mov）。国产 / 日本 / 韩国 / 欧美 / 无码 / 动漫 / 91大神 / 自拍流出 / 主播福利 / 探花 / 经典三级共 11 个分类，热门推荐、关键词搜索、1080p 播放。接口加密与请求签名、播放地址签名都已完整实现，无需任何账号。1.0.3 修掉「线路正在整理」这个报错：片源清单的域名没有在清单文件里声明，宿主拦掉了取清单的请求，现在补上了，取不到时还会自动再试一次。 更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。"
+    },
+    {
+      "id": "com.idj.ext.dsd",
+      "name": "帝果",
+      "manifest": "dsd.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.1.0",
+      "description": "帝果（dsd.com.se）：独家精选 / 中文字幕 / 最新无码 / 无码破解 / 最新中文 / 最新免费，关键词搜索。VIP 专享片自动解析真实片源（已实测 20/20 可播）。简介首行带频道信息。更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。"
+    },
+    {
+      "id": "com.idj.ext.duanjuhe",
+      "name": "短剧合集",
+      "manifest": "duanjuhe.idjplugin",
+      "type": "video",
+      "adult": false,
+      "version": "1.0.0",
+      "description": "四个片库聚合的短剧频道（影视天堂 / 量子片库 / 非凡片库 / 如意片库）。首页按更新时间混排最新短剧，也能按片库分开浏览，一次搜遍四个库。播放直取 m3u8 直链，没有年龄确认、没有会员墙；某个片库挂了，其余照常出片。更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。"
+    },
+    {
+      "id": "com.idj.ext.eporner",
+      "name": "Eporner",
+      "manifest": "eporner.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.1",
+      "description": "Eporner 官方 API。最新、本周/本月热门、评分最高、最多观看、搜索；列表与详情完整（取流受站点会话校验限制）。更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。"
+    },
+    {
+      "id": "com.idj.ext.hanime1",
+      "name": "Hanime1",
+      "manifest": "hanime1.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.2",
+      "description": "Hanime1.me 番剧向。最新上架、最多观看、本周/本月热门、最多收藏、搜索，MP4/HLS 取流。v1.0.2：修复封面不显示、播放线路打不开；简介首行固定带频道引流。站点有 Cloudflare，首次需在 App 里过验证。更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。"
+    },
+    {
+      "id": "com.idj.ext.heitao",
+      "name": "黑桃短剧",
+      "manifest": "heitao.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.3",
+      "description": "黑桃短剧（heitaodj.com）：现代都市 / 古装传奇 / 仙侠玄幻 / 科幻脑洞 / 灵异悬疑 / 其他短剧，关键词搜索，取流走播放器配置还原 m3u8 直链。支持域名自动切换。简介首行带频道信息。更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。"
+    },
+    {
+      "id": "com.idj.ext.hsck",
+      "name": "黄色仓库",
+      "manifest": "hsck.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "2.0.2",
+      "description": "黄色仓库（hsck）日韩/国产/欧美/动漫，12 个分类，关键词搜索。入口走品牌域名 hsck.cc / hsck.tv / hsck.pw，站点换域名时自动跟随 301 到当前镜像，并记住能用的那个，不用重装插件。封面走图源服务器的 HTTPS 域名入口直连（不依赖第三方中转）。取流走详情页票据换 m3u8 直链。简介首行带频道信息。更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。"
+    },
+    {
+      "id": "com.idj.ext.huangju",
+      "name": "剧果",
+      "manifest": "huangju.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.4",
+      "description": "剧果（huangju.net）：最新 / 热门 / 成人 / 都市 / 青春等分类，关键词搜索。修复播放报「网络连接失败」：每次播放重新取签名、中转发布后回读校验并自动切备用通道、播放前实测片源分片连通性，连不上给出明确提示。更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。"
+    },
+    {
+      "id": "com.idj.ext.jable",
+      "name": "Jable",
+      "manifest": "jable.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.1",
+      "description": "Jable.tv 全站。最新更新、今日/本周/本月热门、中文字幕、无码、搜索，HLS 取流。站点有 Cloudflare，首次需在 App 里过验证。更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。"
+    },
+    {
+      "id": "com.idj.ext.javmix",
+      "name": "Javmix",
+      "manifest": "javmix.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": "【本插件由TG频道〖多多纯净软件分享〗提供，频道号@yydsys】\n\nJavmix（javmix.tv）：日系 AV 站，エロ動画 / モザイク除去 / 素人投稿 / 急上昇 / 人気 五个分区，关键词搜索、翻页都支持。列表和详情直接读页面，取流是解站点自己的打包线路参数、拿到带签名的 m3u8 直连播放，不中转。\n\n每部片子有多条线路（VS / MI / ST / DM），默认自动挑最稳的一条；某条卡住就退回详情页，插件会自动换下一条。"
+    },
+    {
+      "id": "com.idj.ext.javtiful",
+      "name": "JavTiful",
+      "manifest": "javtiful.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.7.0",
+      "description": "【本插件由TG频道〖多多纯净软件分享〗提供，频道号@yydsys】\n\nJavTiful 日本向全站。推荐位、最新、本周/本月热门、有码、无码、去马赛克；关键词搜索；取流走播放票据换取签名 MP4 直链。"
+    },
+    {
+      "id": "com.idj.ext.jinguoduanju",
+      "name": "禁果短剧",
+      "manifest": "jinguoduanju.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.3.0",
+      "description": "禁果短剧（jinguoduanju.app）：推荐 / 热度 / 原创分类 / 标签筛选，关键词搜索。片源地址由服务端预先整理，播放不需要设备发送登录凭证，换网络也能播。简介首行带频道信息。更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。"
+    },
+    {
+      "id": "com.idj.ext.kanav",
+      "name": "KanAV",
+      "manifest": "kanav.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.2",
+      "description": "【本插件由TG频道〖多多纯净软件分享〗提供，频道号@yydsys】\n\nKanAV（kanav.ad）：中文字幕、日本无码、国产、自拍流出、探花、主播、动漫里番共 13 个分类，关键词搜索，支持翻页。列表和详情直接读页面，取流把播放页里那层编码解成 m3u8 交给播放器，秒开不中转。"
+    },
+    {
+      "id": "com.idj.ext.kissjav",
+      "name": "KissJAV",
+      "manifest": "kissjav.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.2",
+      "description": "【本插件由TG频道〖多多纯净软件分享〗提供，频道号@yydsys】\n\nKissJAV（kissjav.li）：最新更新、最多播放、今日最热、评分最高，另有 Korean Porn / Korean BJ / JAV 无码 / FC2PPV / MyFans / Voyeur 等分类，关键词搜索。取流是站点给的 MP4 直链，播放前会先自己探一次，探不通的线路不交出去。"
+    },
+    {
+      "id": "com.idj.ext.licefor",
+      "name": "AI深夜短剧",
+      "manifest": "licefor.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.2",
+      "description": "AI深夜短剧（licefor.aisydj.cc）。AI成人短剧、AI成人漫剧两个主分类，首页轮播与最新上架，关键词搜索、详情选集齐全。播放直取站点原片源，没有会员墙、没有付费解锁。1.0.2 修掉播放信息无效的问题：从详情页直接点播放也能正常起播，播放清单统一整理后再交给播放器。 更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。"
+    },
+    {
+      "id": "com.idj.ext.madou",
+      "name": "麻豆社",
+      "manifest": "madou.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.7",
+      "description": "麻豆社国产传媒聚合。麻豆传媒/番外篇/导演系列、天美、星空无限、精东、果冻、蜜桃、皇家华人、大象、兔子先生、91制片厂、猫爪、PsychoPornTW；关键词搜索；取出 HLS 直链。更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。"
+    },
+    {
+      "id": "com.idj.ext.missav",
+      "name": "MissAV",
+      "manifest": "missav.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.1",
+      "description": "MissAV 全站。多镜像自动探测（fans/media/ws/ai/live/mrst）。今日/本周/本月热门、中文字幕、无码流出、SIRO、麻豆、FC2、搜索，HLS 多码率取流。更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。"
+    },
+    {
+      "id": "com.idj.ext.pornhub",
+      "name": "Pornhub",
+      "manifest": "pornhub.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.1",
+      "description": "Pornhub 官方站点。热榜/评分/评论/最长/本周热门、关键词搜索、HLS+MP4 取流。更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。"
+    },
+    {
+      "id": "com.idj.ext.supjav",
+      "name": "SupJav",
+      "manifest": "supjav.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.2.0",
+      "description": "SupJav 免验证版（TG频道@yydsys 出品）。最新、无码、有码、中文字幕、素人、搜索；自动取播放页的 HLS 地址（720P），全程不需要过站点验证。"
+    },
+    {
+      "id": "com.idj.ext.xnxx",
+      "name": "XNXX",
+      "manifest": "xnxx.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.1",
+      "description": "XNXX 官方站点。月度榜、标签分类、关键词搜索、HLS+MP4 取流。更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。"
+    },
+    {
+      "id": "com.idj.ext.xvideos",
+      "name": "XVideos",
+      "manifest": "xvideos.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.1",
+      "description": "XVideos 官方站点。支持热榜/最新/本周热门/评分、关键词搜索、HLS+MP4 取流。更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。"
+    },
+    {
+      "id": "com.idj.ext.yeguo",
+      "name": "野果",
+      "manifest": "yeguo.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.2.0",
+      "description": "野果短剧(yeguodj 系列):主题/设定/背景/时间/推荐筛选,关键词搜索;接口响应自带加密,插件内解开直取 m3u8。列表与详情封面使用站点明文图源(逐条补全+7天缓存);分集编号改为纯数字传输,兼容宿主截断/改写,播放多路自校准(映射表→剧号/集号→分集重拉→剧名找回),失败直说原因。更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。"
+    },
+    {
+      "id": "com.idj.ext.yesheai",
+      "name": "夜社短剧",
+      "manifest": "yesheai.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": "夜社短剧（yesheai.com）。成人短剧 / 国产短剧 / 海外短剧 / 动漫 / AI漫剧 / 电影 / 网剧 / 综艺，分类浏览带翻页、关键词搜索、详情选集、HLS 播放。播放清单由插件自己整理成绝对地址，自建片源与采集片源都能直接播。更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。"
+    }
+  ],
+  "cms": []
+}
